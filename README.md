@@ -16,7 +16,7 @@ Website: https://futurmindai.com · Owner: Ghulam Mustafa Janjua (Dubai, UAE)
 | `about.html`, `contact.html` | Brand and contact pages |
 | `privacy.html`, `terms.html`, `disclaimer.html` | Legal pages (AdSense-ready) |
 | `404.html` | Custom "page not found" page |
-| `*-2026.html`, `what-is-chatgpt.html` | Articles |
+| `*-2026.html` | Articles |
 | `thumbnails/` | Blog card images (SVG) |
 | `images/og/` | Social sharing images (PNG, 1200x630) |
 | `brand/` | Favicon and brand assets |
